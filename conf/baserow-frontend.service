@@ -1,7 +1,7 @@
 [Unit]
 Description=Baserow frontend
 Documentation=https://baserow.io
-After=network.target postgresql.service
+After=network.target postgresql.service baserow-backend.service
 
 [Service]
 Type=simple
